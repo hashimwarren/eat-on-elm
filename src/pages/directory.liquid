@@ -1,0 +1,78 @@
+---
+layout: base.liquid
+title: Restaurant Directory
+description: Browse and filter all restaurants in downtown Greensboro on Elm Street. Sort by cuisine, rating, and location.
+permalink: /directory/index.html
+---
+
+<!-- Directory Page Header -->
+<div class="mb-8">
+  <h1 class="text-3xl md:text-4xl font-bold mb-4">Restaurant Directory</h1>
+  <p class="text-lg text-gray-600">
+    Explore all restaurants in downtown Greensboro on Elm Street. Use the filters below to find exactly what you're looking for.
+  </p>
+</div>
+
+<!-- Filter Component -->
+{% include 'components/filter.liquid' %}
+
+<!-- Restaurant Listing -->
+<div id="restaurant-container" class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+  {% for restaurant in restaurants.all %}
+    {% include 'components/restaurant-card.liquid', restaurant: restaurant %}
+    {% include 'components/restaurant-schema.liquid', restaurant: restaurant %}
+  {% endfor %}
+</div>
+
+<!-- No Results Message (hidden by default) -->
+<div id="no-results" class="hidden text-center py-12">
+  <h3 class="text-xl font-bold">No restaurants found</h3>
+  <p class="mt-2">Try changing your filters or search terms.</p>
+</div>
+
+<!-- Pagination for future use when we have many restaurants -->
+<div class="mt-12 flex justify-center">
+  <nav class="inline-flex rounded-md shadow-sm" aria-label="Pagination">
+    <a href="#" class="relative inline-flex items-center px-4 py-2 rounded-l-md border border-gray-300 bg-white text-sm font-medium text-gray-700 hover:bg-gray-100">
+      Previous
+    </a>
+    <a href="#" class="relative inline-flex items-center px-4 py-2 border border-gray-300 bg-white text-sm font-medium text-gray-700 hover:bg-gray-100">
+      1
+    </a>
+    <a href="#" aria-current="page" class="relative inline-flex items-center px-4 py-2 border border-gray-300 bg-primary text-sm font-medium text-white">
+      2
+    </a>
+    <a href="#" class="relative inline-flex items-center px-4 py-2 border border-gray-300 bg-white text-sm font-medium text-gray-700 hover:bg-gray-100">
+      3
+    </a>
+    <a href="#" class="relative inline-flex items-center px-4 py-2 rounded-r-md border border-gray-300 bg-white text-sm font-medium text-gray-700 hover:bg-gray-100">
+      Next
+    </a>
+  </nav>
+</div>
+
+<script>
+  document.addEventListener('DOMContentLoaded', () => {
+    // Set up filtering based on URL parameters
+    const urlParams = new URLSearchParams(window.location.search);
+    const cuisineParam = urlParams.get('cuisine');
+    const ratingParam = urlParams.get('rating');
+    
+    const cuisineFilter = document.getElementById('cuisine-filter');
+    const ratingFilter = document.getElementById('rating-filter');
+    
+    if (cuisineParam && cuisineFilter) {
+      cuisineFilter.value = cuisineParam;
+    }
+    
+    if (ratingParam && ratingFilter) {
+      ratingFilter.value = ratingParam;
+    }
+    
+    // Trigger the filter if params are present
+    if ((cuisineParam || ratingParam) && cuisineFilter && ratingFilter) {
+      const event = new Event('change');
+      document.getElementById('filter-form').dispatchEvent(event);
+    }
+  });
+</script>

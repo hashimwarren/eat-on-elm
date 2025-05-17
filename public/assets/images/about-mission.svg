@@ -1,0 +1,7 @@
+# This is a placeholder SVG for the about page image
+<svg xmlns="http://www.w3.org/2000/svg" width="800" height="500" viewBox="0 0 800 500">
+  <rect width="800" height="500" fill="#F8FAFC"/>
+  <rect x="100" y="100" width="600" height="300" rx="8" fill="#0F766E" opacity="0.1"/>
+  <text x="400" y="250" font-family="Arial" font-size="32" font-weight="bold" text-anchor="middle" fill="#0F766E">Elm Street, Downtown Greensboro</text>
+  <text x="400" y="300" font-family="Arial" font-size="20" text-anchor="middle" fill="#1E293B">A vibrant dining destination</text>
+</svg>

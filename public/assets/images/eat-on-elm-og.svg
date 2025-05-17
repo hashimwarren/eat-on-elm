@@ -1,0 +1,7 @@
+# This is a placeholder SVG for social media preview
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="630" viewBox="0 0 1200 630">
+  <rect width="1200" height="630" fill="#0F766E"/>
+  <rect x="100" y="215" width="1000" height="200" fill="#F8FAFC"/>
+  <text x="600" y="320" font-family="Arial" font-size="72" font-weight="bold" text-anchor="middle" fill="#0F766E">Eat on Elm</text>
+  <text x="600" y="380" font-family="Arial" font-size="32" text-anchor="middle" fill="#1E293B">Downtown Greensboro Restaurant Directory</text>
+</svg>

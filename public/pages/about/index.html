@@ -1,0 +1,424 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>About Eat on Elm | Eat on Elm - Downtown Greensboro Restaurant Directory</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="Learn about Eat on Elm, your guide to restaurants in downtown Greensboro on Elm Street.">
+  <meta name="keywords" content="restaurants, Greensboro, downtown, Elm Street, dining, food, cuisine">
+  <meta name="author" content="Eat on Elm">
+  
+  <!-- Open Graph / Social Media Meta Tags -->
+  <meta property="og:title" content="About Eat on Elm | Eat on Elm">
+  <meta property="og:description" content="Learn about Eat on Elm, your guide to restaurants in downtown Greensboro on Elm Street.">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="https://eatonelm.com/pages/about/">
+  <meta property="og:image" content="https://eatonelm.com/assets/images/eat-on-elm-og.jpg">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="/assets/images/favicon.ico">
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  
+  <!-- Font preloads -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <!-- Header -->
+  <!-- filepath: /home/hashim/eat-on-elm/src/_includes/components/header.liquid -->
+<header class="bg-white shadow-md">
+  <div class="container mx-auto px-4 py-6">
+    <div class="flex flex-col md:flex-row md:justify-between md:items-center">
+      <!-- Logo -->
+      <div class="flex items-center justify-between mb-4 md:mb-0">
+        <a href="/" class="flex items-center">
+          <span class="text-2xl font-display font-bold text-teal-700">Eat on Elm</span>
+        </a>
+        
+        <!-- Mobile menu button -->
+        <div class="md:hidden">
+          <button id="menu-toggle" class="focus:outline-none" aria-label="Toggle navigation menu">
+            <svg class="h-6 w-6 fill-current text-primary" viewBox="0 0 24 24">
+              <path id="menu-icon" class="block" fill-rule="evenodd" clip-rule="evenodd" d="M4 6h16v2H4V6zm0 5h16v2H4v-2zm0 5h16v2H4v-2z"></path>
+              <path id="close-icon" class="hidden" fill-rule="evenodd" clip-rule="evenodd" d="M6 18L18 6M6 6l12 12"></path>
+            </svg>
+          </button>
+        </div>
+      </div>
+      
+      <!-- Navigation Menu -->
+      <nav id="navigation" class="hidden md:block">
+        <ul class="flex flex-col md:flex-row md:space-x-8">
+          
+            <li class="my-2 md:my-0">
+              <a href="/" 
+                class="block text-gray-800 hover:text-teal-700 transition-colors duration-300 
+                ">
+                Home
+              </a>
+            </li>
+          
+            <li class="my-2 md:my-0">
+              <a href="/directory/" 
+                class="block text-gray-800 hover:text-teal-700 transition-colors duration-300 
+                ">
+                Directory
+              </a>
+            </li>
+          
+            <li class="my-2 md:my-0">
+              <a href="/about/" 
+                class="block text-gray-800 hover:text-teal-700 transition-colors duration-300 
+                ">
+                About
+              </a>
+            </li>
+          
+            <li class="my-2 md:my-0">
+              <a href="/contact/" 
+                class="block text-gray-800 hover:text-teal-700 transition-colors duration-300 
+                ">
+                Contact
+              </a>
+            </li>
+          
+          <li class="my-2 md:my-0">
+            <a href="/directory/" class="block px-4 py-2 rounded-md bg-teal-700 text-white hover:bg-teal-800 transition-colors duration-300">
+              Find Food
+            </a>
+          </li>
+        </ul>
+      </nav>
+    </div>
+  </div>
+</header>
+
+<script>
+  // Mobile menu toggle functionality
+  document.addEventListener('DOMContentLoaded', () => {
+    const menuToggle = document.getElementById('menu-toggle');
+    const navigation = document.getElementById('navigation');
+    const menuIcon = document.getElementById('menu-icon');
+    const closeIcon = document.getElementById('close-icon');
+    
+    if (menuToggle && navigation) {
+      menuToggle.addEventListener('click', () => {
+        navigation.classList.toggle('hidden');
+        menuIcon.classList.toggle('hidden');
+        closeIcon.classList.toggle('hidden');
+      });
+    }
+  });
+</script>
+
+  
+  <!-- Main Content -->
+  <main id="main" class="container-custom py-6 md:py-10">
+    
+<!-- About Page Header -->
+<div class="mb-12">
+  <h1 class="text-3xl md:text-4xl font-bold mb-4">About Eat on Elm</h1>
+  <p class="text-lg text-gray-600">
+    Your comprehensive guide to dining in downtown Greensboro
+  </p>
+</div>
+
+<div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+  <div>
+    <h2 class="text-2xl font-bold mb-4">Our Mission</h2>
+    <p class="mb-4">
+      At Eat on Elm, we're passionate about connecting people with great food experiences in downtown Greensboro. Our mission is to showcase the diverse culinary scene along Elm Street and help locals and visitors alike discover their next favorite restaurant.
+    </p>
+    <p class="mb-4">
+      We believe that a vibrant downtown dining scene is essential to our community's culture and economy. By providing a comprehensive, user-friendly directory of restaurants, we hope to support local businesses and enhance the dining experience for everyone who visits Greensboro.
+    </p>
+    <p>
+      Whether you're a downtown worker looking for a quick lunch, a tourist exploring the area, or a local planning a night out, Eat on Elm is your trusted resource for finding the perfect dining spot.
+    </p>
+  </div>
+  <div>
+    <img src="/assets/images/about-mission.jpg" alt="Downtown Greensboro Elm Street" class="rounded-lg shadow-lg">
+  </div>
+</div>
+
+<div class="grid md:grid-cols-2 gap-12 items-center mb-16">
+  <div class="order-2 md:order-1">
+    <img src="/assets/images/about-features.jpg" alt="Restaurant interior on Elm Street" class="rounded-lg shadow-lg">
+  </div>
+  <div class="order-1 md:order-2">
+    <h2 class="text-2xl font-bold mb-4">What We Offer</h2>
+    <ul class="space-y-4">
+      <li class="flex">
+        <svg class="h-6 w-6 text-teal-700 mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+        </svg>
+        <span>Comprehensive restaurant listings with detailed information</span>
+      </li>
+      <li class="flex">
+        <svg class="h-6 w-6 text-primary mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+        </svg>
+        <span>Advanced filtering by cuisine type, rating, and location</span>
+      </li>
+      <li class="flex">
+        <svg class="h-6 w-6 text-primary mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+        </svg>
+        <span>Direct access to restaurant menus and contact information</span>
+      </li>
+      <li class="flex">
+        <svg class="h-6 w-6 text-primary mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+        </svg>
+        <span>Featured restaurant recommendations</span>
+      </li>
+      <li class="flex">
+        <svg class="h-6 w-6 text-primary mr-2 flex-shrink-0" fill="none" stroke="currentColor" viewBox="0 0 24 24">
+          <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M5 13l4 4L19 7"></path>
+        </svg>
+        <span>Mobile-friendly design for on-the-go restaurant discovery</span>
+      </li>
+    </ul>
+  </div>
+</div>
+
+<!-- Team Section (Placeholder) -->
+<div class="mb-16">
+  <h2 class="text-2xl font-bold mb-8 text-center">Our Team</h2>
+  <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+    <!-- Team Member 1 -->
+    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+      <div class="p-6 text-center">
+        <div class="w-32 h-32 bg-gray-200 rounded-full mx-auto mb-4"></div>
+        <h3 class="font-bold text-lg">Jane Doe</h3>
+        <p class="text-gray-600">Founder & Director</p>
+      </div>
+    </div>
+    
+    <!-- Team Member 2 -->
+    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+      <div class="p-6 text-center">
+        <div class="w-32 h-32 bg-gray-200 rounded-full mx-auto mb-4"></div>
+        <h3 class="font-bold text-lg">John Smith</h3>
+        <p class="text-gray-600">Food Critic</p>
+      </div>
+    </div>
+    
+    <!-- Team Member 3 -->
+    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+      <div class="p-6 text-center">
+        <div class="w-32 h-32 bg-gray-200 rounded-full mx-auto mb-4"></div>
+        <h3 class="font-bold text-lg">Emily Johnson</h3>
+        <p class="text-gray-600">Restaurant Relations</p>
+      </div>
+    </div>
+    
+    <!-- Team Member 4 -->
+    <div class="bg-white rounded-lg shadow-md overflow-hidden">
+      <div class="p-6 text-center">
+        <div class="w-32 h-32 bg-gray-200 rounded-full mx-auto mb-4"></div>
+        <h3 class="font-bold text-lg">Michael Brown</h3>
+        <p class="text-gray-600">Web Developer</p>
+      </div>
+    </div>
+  </div>
+</div>
+
+<!-- Call to Action -->
+<div class="bg-teal-700 text-white rounded-lg shadow-lg p-8 text-center">
+  <h2 class="text-2xl font-bold mb-4">Join Our Community</h2>
+  <p class="mb-6">
+    Stay updated on new restaurants, special events, and exclusive offers.
+  </p>
+  <form class="max-w-md mx-auto flex">
+    <input 
+      type="email" 
+      placeholder="Your email address" 
+      class="flex-grow p-3 rounded-l-md focus:outline-none text-gray-800"
+      required
+    >
+    <button 
+      type="submit" 
+      class="bg-amber-500 hover:bg-amber-600 text-white font-bold py-3 px-6 rounded-r-md transition-colors duration-300"
+    >
+      Subscribe
+    </button>
+  </form>
+</div>
+
+  </main>
+  
+  <!-- Footer -->
+  <!-- filepath: /home/hashim/eat-on-elm/src/_includes/components/footer.liquid -->
+<footer class="bg-slate-800 text-white py-12">
+  <div class="container mx-auto px-4">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <!-- About Column -->
+      <div>
+        <h3 class="text-xl font-bold mb-4">Eat on Elm</h3>
+        <p class="mb-4">Your guide to discovering the best dining options in downtown Greensboro on Elm Street.</p>
+        <div class="flex space-x-4">
+          <a href="https://facebook.com" class="text-white hover:text-amber-500" aria-label="Facebook">
+            <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"></path>
+            </svg>
+          </a>
+          <a href="https://twitter.com" class="text-white hover:text-amber-500" aria-label="Twitter">
+            <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"></path>
+            </svg>
+          </a>
+          <a href="https://instagram.com" class="text-white hover:text-amber-500" aria-label="Instagram">
+            <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+      
+      <!-- Quick Links -->
+      <div>
+        <h3 class="text-xl font-bold mb-4">Quick Links</h3>
+        <ul class="space-y-2">
+          
+            <li>
+              <a href="/" class="hover:text-amber-500 transition-colors duration-300">Home</a>
+            </li>
+          
+            <li>
+              <a href="/directory/" class="hover:text-amber-500 transition-colors duration-300">Directory</a>
+            </li>
+          
+            <li>
+              <a href="/about/" class="hover:text-amber-500 transition-colors duration-300">About</a>
+            </li>
+          
+            <li>
+              <a href="/contact/" class="hover:text-amber-500 transition-colors duration-300">Contact</a>
+            </li>
+          
+        </ul>
+      </div>
+      
+      <!-- Contact Info -->
+      <div>
+        <h3 class="text-xl font-bold mb-4">Contact Us</h3>
+        <address class="not-italic">
+          <p class="mb-2">Eat on Elm</p>
+          <p class="mb-2">301 S Elm Street</p>
+          <p class="mb-2">Greensboro, NC 27401</p>
+          <p class="mb-2">
+            <a href="mailto:info@eatonelm.com" class="hover:text-amber-500 transition-colors duration-300">info@eatonelm.com</a>
+          </p>
+          <p>
+            <a href="tel:+13362345678" class="hover:text-amber-500 transition-colors duration-300">(336) 234-5678</a>
+          </p>
+        </address>
+      </div>
+    </div>
+    
+    <!-- Footer Bottom -->
+    <div class="border-t border-gray-700 mt-8 pt-6 text-center">
+      <p>
+        © 2025 Eat on Elm. All rights reserved. Built with
+        <a href="https://www.11ty.dev/" class="text-amber-500 hover:underline" target="_blank" rel="noopener">Eleventy</a>.
+      </p>
+    </div>
+  </div>
+</footer>
+
+  
+  <!-- Scripts -->
+  <script src="/assets/js/main.js" defer></script>
+  <!-- filepath: /home/hashim/eat-on-elm/src/_includes/components/footer.liquid -->
+<footer class="bg-slate-800 text-white py-12">
+  <div class="container mx-auto px-4">
+    <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+      <!-- About Column -->
+      <div>
+        <h3 class="text-xl font-bold mb-4">Eat on Elm</h3>
+        <p class="mb-4">Your guide to discovering the best dining options in downtown Greensboro on Elm Street.</p>
+        <div class="flex space-x-4">
+          <a href="https://facebook.com" class="text-white hover:text-amber-500" aria-label="Facebook">
+            <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M22 12c0-5.523-4.477-10-10-10S2 6.477 2 12c0 4.991 3.657 9.128 8.438 9.878v-6.987h-2.54V12h2.54V9.797c0-2.506 1.492-3.89 3.777-3.89 1.094 0 2.238.195 2.238.195v2.46h-1.26c-1.243 0-1.63.771-1.63 1.562V12h2.773l-.443 2.89h-2.33v6.988C18.343 21.128 22 16.991 22 12z"></path>
+            </svg>
+          </a>
+          <a href="https://twitter.com" class="text-white hover:text-amber-500" aria-label="Twitter">
+            <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M8.29 20.251c7.547 0 11.675-6.253 11.675-11.675 0-.178 0-.355-.012-.53A8.348 8.348 0 0022 5.92a8.19 8.19 0 01-2.357.646 4.118 4.118 0 001.804-2.27 8.224 8.224 0 01-2.605.996 4.107 4.107 0 00-6.993 3.743 11.65 11.65 0 01-8.457-4.287 4.106 4.106 0 001.27 5.477A4.072 4.072 0 012.8 9.713v.052a4.105 4.105 0 003.292 4.022 4.095 4.095 0 01-1.853.07 4.108 4.108 0 003.834 2.85A8.233 8.233 0 012 18.407a11.616 11.616 0 006.29 1.84"></path>
+            </svg>
+          </a>
+          <a href="https://instagram.com" class="text-white hover:text-amber-500" aria-label="Instagram">
+            <svg class="h-6 w-6" fill="currentColor" viewBox="0 0 24 24">
+              <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"></path>
+            </svg>
+          </a>
+        </div>
+      </div>
+      
+      <!-- Quick Links -->
+      <div>
+        <h3 class="text-xl font-bold mb-4">Quick Links</h3>
+        <ul class="space-y-2">
+          
+            <li>
+              <a href="/" class="hover:text-amber-500 transition-colors duration-300">Home</a>
+            </li>
+          
+            <li>
+              <a href="/directory/" class="hover:text-amber-500 transition-colors duration-300">Directory</a>
+            </li>
+          
+            <li>
+              <a href="/about/" class="hover:text-amber-500 transition-colors duration-300">About</a>
+            </li>
+          
+            <li>
+              <a href="/contact/" class="hover:text-amber-500 transition-colors duration-300">Contact</a>
+            </li>
+          
+        </ul>
+      </div>
+      
+      <!-- Contact Info -->
+      <div>
+        <h3 class="text-xl font-bold mb-4">Contact Us</h3>
+        <address class="not-italic">
+          <p class="mb-2">Eat on Elm</p>
+          <p class="mb-2">301 S Elm Street</p>
+          <p class="mb-2">Greensboro, NC 27401</p>
+          <p class="mb-2">
+            <a href="mailto:info@eatonelm.com" class="hover:text-amber-500 transition-colors duration-300">info@eatonelm.com</a>
+          </p>
+          <p>
+            <a href="tel:+13362345678" class="hover:text-amber-500 transition-colors duration-300">(336) 234-5678</a>
+          </p>
+        </address>
+      </div>
+    </div>
+    
+    <!-- Footer Bottom -->
+    <div class="border-t border-gray-700 mt-8 pt-6 text-center">
+      <p>
+        © 2025 Eat on Elm. All rights reserved. Built with
+        <a href="https://www.11ty.dev/" class="text-amber-500 hover:underline" target="_blank" rel="noopener">Eleventy</a>.
+      </p>
+    </div>
+  </div>
+</footer>
+
+  
+  <!-- Scripts -->
+  <script src="/assets/js/main.js" defer></script>
+  
+  <!-- Schema.org Restaurant JSON-LD -->
+  
+</body>
+</html>

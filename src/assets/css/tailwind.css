@@ -1,0 +1,102 @@
+/* Tailwind CSS base imports */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer components {
+  /* Global Styles & Typography */
+  body {
+    @apply bg-neutral-light font-sans text-neutral-darkest leading-relaxed;
+  }
+
+  h1, h2, h3, h4, h5, h6 {
+    @apply font-display text-neutral-darkest;
+  }
+
+  h1 {
+    @apply text-4xl md:text-5xl font-bold mb-6;
+  }
+
+  h2 {
+    @apply text-3xl font-bold mb-8;
+  }
+
+  h3 {
+    @apply text-2xl font-semibold mb-4;
+  }
+
+  a {
+    @apply text-primary hover:text-primary-dark transition-colors duration-300;
+  }
+
+  /* Buttons */
+  .btn {
+    @apply px-6 py-3 rounded-lg font-semibold shadow-md transition-all duration-300 transform focus:outline-none focus:ring-2 focus:ring-offset-2;
+  }
+
+  .btn-primary {
+    @apply bg-primary text-white hover:bg-primary-dark focus:ring-primary;
+  }
+
+  .btn-secondary {
+    @apply bg-secondary text-white hover:bg-secondary-dark focus:ring-secondary;
+  }
+
+  .btn-accent {
+    @apply bg-accent text-white hover:bg-accent-dark focus:ring-accent;
+  }
+
+  .btn-outline-primary {
+    @apply bg-transparent border-2 border-primary text-primary hover:bg-primary hover:text-white focus:ring-primary;
+  }
+
+  /* Cards */
+  .card {
+    @apply bg-white rounded-xl shadow-card overflow-hidden transition-shadow duration-300 hover:shadow-card-hover;
+  }
+
+  /* Forms */
+  input[type="text"],
+  input[type="email"],
+  input[type="tel"],
+  textarea,
+  select {
+    @apply block w-full px-4 py-3 border border-neutral-light rounded-lg shadow-sm focus:outline-none focus:ring-2 focus:ring-primary focus:border-transparent;
+  }
+
+  label {
+    @apply block text-sm font-medium text-neutral-dark mb-1;
+  }
+
+  /* Utility Classes */
+  .container-custom {
+    @apply w-full max-w-7xl mx-auto px-4 sm:px-6 lg:px-8;
+  }
+
+  /* Header & Footer specific styles (can be further customized in their liquid files) */
+  header {
+    @apply bg-white shadow-md sticky top-0 z-50;
+  }
+
+  footer {
+    @apply bg-neutral-darkest text-neutral-light py-12;
+  }
+
+  /* Restaurant Card Specifics - can be adjusted in restaurant-card.liquid if needed */
+  .restaurant-item h3 {
+    @apply text-xl font-bold text-primary;
+  }
+
+  .restaurant-item .badge {
+    @apply bg-secondary text-white text-xs px-2 py-1 rounded-full font-semibold;
+  }
+
+  /* Ensure SVGs in cards and elsewhere have consistent sizing if not handled by Tailwind classes */
+  .icon-sm {
+    @apply h-5 w-5;
+  }
+
+  .icon-md {
+    @apply h-6 w-6;
+  }
+}

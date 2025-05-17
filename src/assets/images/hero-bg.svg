@@ -1,0 +1,21 @@
+# This is a placeholder SVG for the hero background
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="600" viewBox="0 0 1400 600">
+  <rect width="1400" height="600" fill="#0F766E"/>
+  <path d="M0,400 Q350,450 700,400 T1400,400 V600 H0 Z" fill="#0e6862"/>
+  <path d="M0,450 Q350,500 700,450 T1400,450 V600 H0 Z" fill="#0d5a54" opacity="0.7"/>
+  <path d="M0,500 Q350,550 700,500 T1400,500 V600 H0 Z" fill="#0c4c47" opacity="0.5"/>
+  
+  <!-- Pattern -->
+  <circle cx="200" cy="150" r="5" fill="#ffffff" opacity="0.2"/>
+  <circle cx="500" cy="250" r="5" fill="#ffffff" opacity="0.2"/>
+  <circle cx="800" cy="100" r="5" fill="#ffffff" opacity="0.2"/>
+  <circle cx="1100" cy="200" r="5" fill="#ffffff" opacity="0.2"/>
+  <circle cx="1300" cy="300" r="5" fill="#ffffff" opacity="0.2"/>
+  <circle cx="300" cy="350" r="5" fill="#ffffff" opacity="0.2"/>
+  <circle cx="600" cy="150" r="5" fill="#ffffff" opacity="0.2"/>
+  <circle cx="900" cy="250" r="5" fill="#ffffff" opacity="0.2"/>
+  <circle cx="1200" cy="150" r="5" fill="#ffffff" opacity="0.2"/>
+  <circle cx="400" cy="100" r="5" fill="#ffffff" opacity="0.2"/>
+  <circle cx="700" cy="300" r="5" fill="#ffffff" opacity="0.2"/>
+  <circle cx="1000" cy="150" r="5" fill="#ffffff" opacity="0.2"/>
+</svg>

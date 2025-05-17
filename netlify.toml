@@ -1,0 +1,32 @@
+# filepath: /home/hashim/eat-on-elm/netlify.toml
+[build]
+  publish = "public"
+  command = "npm run build:all"
+
+[dev]
+  command = "npm run dev:all"
+  port = 8888
+  publish = "public"
+  framework = "eleventy"
+
+# Redirect and rewrite rules
+[[redirects]]
+  from = "/*"
+  to = "/404.html"
+  status = 404
+
+# Headers for security and caching
+[[headers]]
+  for = "/*"
+  [headers.values]
+    X-Frame-Options = "DENY"
+    X-XSS-Protection = "1; mode=block"
+    X-Content-Type-Options = "nosniff"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Content-Security-Policy = "default-src 'self'; script-src 'self' 'unsafe-inline' https://hcaptcha.com https://*.hcaptcha.com; style-src 'self' 'unsafe-inline'; img-src 'self' data:; connect-src 'self'; font-src 'self' https://fonts.googleapis.com https://fonts.gstatic.com; frame-src https://hcaptcha.com https://*.hcaptcha.com;"
+
+# Asset caching
+[[headers]]
+  for = "/assets/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"

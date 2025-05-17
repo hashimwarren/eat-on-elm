@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>{% if title %}{{ title }} | {% endif %}Eat on Elm - Downtown Greensboro Restaurant Directory</title>
+  
+  <!-- SEO Meta Tags -->
+  <meta name="description" content="{{ description | default: 'Discover the best restaurants in downtown Greensboro on Elm Street. Filter by cuisine, rating, and location.' }}">
+  <meta name="keywords" content="restaurants, Greensboro, downtown, Elm Street, dining, food, cuisine">
+  <meta name="author" content="Eat on Elm">
+  
+  <!-- Open Graph / Social Media Meta Tags -->
+  <meta property="og:title" content="{% if title %}{{ title }} | {% endif %}Eat on Elm">
+  <meta property="og:description" content="{{ description | default: 'Discover the best restaurants in downtown Greensboro on Elm Street. Filter by cuisine, rating, and location.' }}">
+  <meta property="og:type" content="website">
+  <meta property="og:url" content="{{ page.url | absolute_url }}">
+  <meta property="og:image" content="{{ '/assets/images/eat-on-elm-og.jpg' | absolute_url }}">
+  
+  <!-- Favicon -->
+  <link rel="icon" href="/assets/images/favicon.ico">
+  <link rel="apple-touch-icon" href="/assets/images/apple-touch-icon.png">
+  
+  <!-- Stylesheets -->
+  <link rel="stylesheet" href="/assets/css/styles.css">
+  
+  <!-- Font preloads -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Montserrat:wght@500;700&display=swap" rel="stylesheet">
+</head>
+<body class="bg-neutral-light text-neutral-darkest font-sans leading-relaxed">
+  <!-- Header -->
+  {% include 'components/header.liquid' %}
+  
+  <!-- Main Content -->
+  <main id="main" class="container-custom py-6 md:py-10">
+    {{ content }}
+  </main>
+  
+  <!-- Footer -->
+  {% include 'components/footer.liquid' %}
+  
+  <!-- Scripts -->
+  <script src="/assets/js/main.js" defer></script>
+  
+  <!-- Schema.org Restaurant JSON-LD -->
+  {% if schema %}
+    <script type="application/ld+json">
+      {{ schema | json }}
+    </script>
+  {% endif %}
+</body>
+</html>

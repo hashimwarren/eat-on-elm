@@ -1,0 +1,5 @@
+# filepath: /home/hashim/eat-on-elm/src/assets/static/robots.txt
+User-agent: *
+Allow: /
+
+Sitemap: https://eatonelm.netlify.app/sitemap.xml

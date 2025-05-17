@@ -1,0 +1,25 @@
+<!-- filepath: /home/hashim/eat-on-elm/src/_includes/components/restaurant-schema.liquid -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "Restaurant",
+  "name": "{{ restaurant.name }}",
+  "address": {
+    "@type": "PostalAddress",
+    "streetAddress": "{{ restaurant.address | split: ',' | first }}",
+    "addressLocality": "Greensboro",
+    "addressRegion": "NC",
+    "postalCode": "{{ restaurant.address | split: ',' | last | split: ' ' | last }}",
+    "addressCountry": "US"
+  },
+  "telephone": "{{ restaurant.phone }}",
+  "aggregateRating": {
+    "@type": "AggregateRating",
+    "ratingValue": "{{ restaurant.yelp_rating_value }}",
+    "reviewCount": "{{ restaurant.review_count }}"
+  },
+  "servesCuisine": "{{ restaurant.cuisine_type }}",
+  "url": "{{ site.url }}/restaurants/{{ restaurant.name | slugify }}/",
+  "menu": "{{ restaurant.menu_link }}"
+}
+</script>
